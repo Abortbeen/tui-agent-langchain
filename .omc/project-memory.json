@@ -1,0 +1,132 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1775109720057,
+  "projectRoot": "/root/zql/zql/zql/tui-agent-langchain",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "pytest",
+        "version": null,
+        "category": "testing"
+      }
+    ],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1775109720052,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src/tui_agent/app.py",
+      "accessCount": 22,
+      "lastAccessed": 1775119407635,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/config.py",
+      "accessCount": 9,
+      "lastAccessed": 1775121067085,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/agent/core.py",
+      "accessCount": 3,
+      "lastAccessed": 1775119415741,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/__main__.py",
+      "accessCount": 1,
+      "lastAccessed": 1775109791784,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/utils/cost.py",
+      "accessCount": 1,
+      "lastAccessed": 1775113592048,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/tools/registry.py",
+      "accessCount": 1,
+      "lastAccessed": 1775115345227,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/mcp/__init__.py",
+      "accessCount": 1,
+      "lastAccessed": 1775119207164,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/mcp/client.py",
+      "accessCount": 1,
+      "lastAccessed": 1775119234640,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/mcp/tool_bridge.py",
+      "accessCount": 1,
+      "lastAccessed": 1775119254822,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/skills/__init__.py",
+      "accessCount": 1,
+      "lastAccessed": 1775119264191,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/skills/registry.py",
+      "accessCount": 1,
+      "lastAccessed": 1775119283173,
+      "type": "file"
+    },
+    {
+      "path": "src/tui_agent/skills/builtin.py",
+      "accessCount": 1,
+      "lastAccessed": 1775119324270,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

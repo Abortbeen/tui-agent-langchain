@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"/root/miniforge3/envs/tui-agent-langchain/bin/python -c \\\"\\nfrom tui_agent.app import TUIAgentApp\\nfrom tui_agent.config import Config\\nfrom tui_agent.skills.registry import get_skills_reg...",
+  "error": "Exit code 1\n  File \"<string>\", line 15\n    aliases = f' ({,\n                   ^\nSyntaxError: f-string: expecting a valid expression after '{'",
+  "timestamp": "2026-04-02T08:55:24.826Z",
+  "retry_count": 1
+}
