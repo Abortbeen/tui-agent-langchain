@@ -2,6 +2,8 @@
 
 An open-source, multi-model, extensible terminal coding agent built on [LangChain](https://github.com/langchain-ai/langchain). Feature-complete to match the capabilities of Claude Code, with a minimal REPL-style terminal interface powered by [Rich](https://github.com/Textualize/rich).
 
+<img width="1452" height="330" alt="image" src="https://github.com/user-attachments/assets/2b416c78-d1d4-4da6-9f4a-237a6626fc57" />
+
 ## Features
 
 - **Multi-model support** - Switch between Anthropic, OpenAI, Google, and Ollama models on the fly
