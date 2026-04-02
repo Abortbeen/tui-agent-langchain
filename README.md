@@ -1,8 +1,12 @@
 # TUI Code Agent (LangChain)
 
 An open-source, multi-model, extensible terminal coding agent built on [LangChain](https://github.com/langchain-ai/langchain). Feature-complete to match the capabilities of Claude Code, with a minimal REPL-style terminal interface powered by [Rich](https://github.com/Textualize/rich).
+<img width="1425" height="270" alt="image" src="https://github.com/user-attachments/assets/95565304-ab7d-4000-94ab-334ad3907d24" />
 
-<img width="1452" height="330" alt="image" src="https://github.com/user-attachments/assets/2b416c78-d1d4-4da6-9f4a-237a6626fc57" />
+<img width="575" height="364" alt="image" src="https://github.com/user-attachments/assets/a58b860c-7018-4020-8973-84f097ba5b6d" />
+
+<img width="1135" height="463" alt="image" src="https://github.com/user-attachments/assets/a5e8ec49-f524-4371-bf4e-3cdf3eee2d77" />
+
 
 ## Features
 
